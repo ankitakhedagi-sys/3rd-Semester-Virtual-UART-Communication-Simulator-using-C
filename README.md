@@ -36,4 +36,5 @@ The simulator represents a basic UART frame as:
 The default configuration uses 8 data bits, no parity, and 1 stop bit.
 
 ## Author
-Ankita Khedagi
+Ankita Malleshi Khedagi 
+
